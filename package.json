@@ -1,0 +1,20 @@
+{
+   "name": "whatsbot",
+   "main": "connect.js",
+   "type": "module",
+   "script": {
+      "start": "node --watch connect.js",
+      "build": "esbuild connect.js --bundle --platform=node --format=esm --target=node24 --minify --minify-syntax --minify-whitespace --minify-identifiers --tree-shaking=true --legal-comments=none --outfile=bot.js"
+   }
+   "dependencies": {
+       "@antonthomzz/travex": "latest",
+       "@whiskeysockets/baileys": "latest",
+       "got": "latest",
+       "jsqr": "latest",
+       "pino": "latest",
+       "brat-canvas": "latest",
+       "tesseract.js": "latest",
+       "tough-cookie": "latest",
+       "wa-sticker-formatter": "latest"
+   }
+}
