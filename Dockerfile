@@ -18,4 +18,4 @@ COPY . .
 
 RUN ffmpeg -version
 
-CMD ["node", "index.js"]
+CMD ["node", "connect.js"]
