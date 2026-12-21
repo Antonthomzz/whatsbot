@@ -1,3 +1,4 @@
+import "@antonthomzz/travex";
 import Pino from 'pino';
 
 import {
@@ -48,7 +49,7 @@ class Whatsapp {
          if (connection === "close") {
             if (lastDisconnect?.error?.output?.statusCode !== DisconnectReason.loggedOut) {
                setTimeout(() => {
-                  Whatsapp.start();
+                  Whatsapp.connect();
                }, 2000);
             }
          }

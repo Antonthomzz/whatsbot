@@ -1,20 +1,28 @@
 {
-   "name": "whatsbot",
-   "main": "connect.js",
-   "type": "module",
-   "script": {
-      "start": "node --watch connect.js",
-      "build": "esbuild connect.js --bundle --platform=node --format=esm --target=node24 --minify --minify-syntax --minify-whitespace --minify-identifiers --tree-shaking=true --legal-comments=none --outfile=bot.js"
-   }
-   "dependencies": {
-       "@antonthomzz/travex": "latest",
-       "@whiskeysockets/baileys": "latest",
-       "got": "latest",
-       "jsqr": "latest",
-       "pino": "latest",
-       "brat-canvas": "latest",
-       "tesseract.js": "latest",
-       "tough-cookie": "latest",
-       "wa-sticker-formatter": "latest"
-   }
+  "name": "whatsbot",
+  "version": "1.0.0",
+  "main": "connect.js",
+  "type": "module",
+  "scripts": {
+    "start": "node connect.js",
+    "dev": "node --watch connect.js",
+    "build": "esbuild connect.js --bundle --platform=node --format=esm --target=node24 --minify --minify-syntax --minify-whitespace --minify-identifiers --tree-shaking=true --legal-comments=none --outfile=bot.js"
+  },
+  "dependencies": {
+    "@antonthomzz/travex": "latest",
+    "@whiskeysockets/baileys": "^7.2.4",
+    "brat-canvas": "latest",
+    "got": "latest",
+    "jsqr": "latest",
+    "pino": "latest",
+    "tesseract.js": "latest",
+    "tough-cookie": "latest",
+    "wa-sticker-formatter": "latest"
+  },
+  "devDependencies": {
+    "esbuild": "latest"
+  },
+  "engines": {
+    "node": "24.x"
+  }
 }

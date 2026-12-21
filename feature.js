@@ -221,7 +221,7 @@ export async function feature(sock, m) {
                .json()
                .then(r => {
                   return r.code !== 200
-                     ? sock.send(m.jid, r.msg);
+                     ? sock.send(m.jid, r.msg)
                      : sock.send_video_url(m.jid, r.data.video_url);
                });
 
@@ -237,7 +237,7 @@ export async function feature(sock, m) {
                .json()
                .then(r => {
                   return r.code !== 200
-                     ? sock.send(m.jid, r.msg);
+                     ? sock.send(m.jid, r.msg)
                      : sock.send_video_url(m.jid, r.data.video_url);
                });
 
@@ -253,7 +253,7 @@ export async function feature(sock, m) {
                .json()
                .then(r => {
                   return r.code !== 200
-                     ? sock.send(m.jid, r.msg);
+                     ? sock.send(m.jid, r.msg)
                      : sock.send_video_url(m.jid, r.data.video_url);
                });
 
